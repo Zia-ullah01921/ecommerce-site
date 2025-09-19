@@ -1,0 +1,103 @@
+/* ya hero section ke css ha  */
+/* ✅ Responsive images */
+.slide-img {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}
+
+/* ✅ Arrow buttons styling */
+.arrow-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+    font-size: 22px;
+    transition: background 0.3s ease;
+}
+
+.arrow-btn:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.left-btn {
+    left: 15px;
+}
+
+.right-btn {
+    right: 15px;
+}
+
+/* ✅ Mobile responsive */
+@media (max-width: 768px) {
+    .slide-img {
+        height: 60vh;
+        /* mobile par thoda chhota */
+    }
+
+    .arrow-btn {
+        padding: 8px;
+        font-size: 18px;
+    }
+}
+
+
+/* Features / Highlights Section  */
+.feature-box {
+    background: #ffffff;
+    transition: transform .25s ease, box-shadow .25s ease;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.feature-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ya ju cars he un ke css ha  */
+.product-card {
+    transition: all 0.3s ease-in-out;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* review section ke css */
+.card {
+    border-radius: 15px;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+
+/* call to action ka code ha hya jani */
+.cta-section {
+    background: linear-gradient(135deg, #ff6a00, #ee0979);
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  }
+  .cta-section h2 {
+    font-size: 2.2rem;
+  }
+  .cta-section .btn {
+    transition: all .3s ease;
+  }
+  .cta-section .btn:hover {
+    background: #000;
+    color: #fff;
+    transform: translateY(-4px);
+  }

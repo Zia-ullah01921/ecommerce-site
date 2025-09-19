@@ -1,0 +1,73 @@
+/* Sidebar Styling */
+.sidebar {
+    position: fixed;
+    top: 70px;
+    /* navbar ke niche start hoga */
+    left: 0;
+    width: 250px;
+    height: calc(100% - 70px);
+    background: #343a40;
+    color: white;
+    overflow-y: auto;
+    transition: all 0.3s;
+    z-index: 999;
+    padding-top: 10px;
+    top: 80px;
+    height: calc(100% - 90px);
+}
+
+.sidebar.collapsed {
+    width: 70px;
+}
+
+.sidebar .nav-link {
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+}
+
+.sidebar .nav-link:hover {
+    background: #495057;
+}
+
+.sidebar .logo-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.sidebar .logo-img {
+    height: 40px;
+}
+
+.sidebar .toggle-btn {
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+    margin: 10px;
+}
+
+.link-text {
+    margin-left: 10px;
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+/* Collapse text + logo */
+.sidebar.collapsed .link-text,
+.sidebar.collapsed .logo-container {
+    display: none;
+}
+
+/* Content area */
+.main-content {
+    margin-left: 250px;
+    margin-top: 80px;
+    /* navbar ke niche se start */
+    padding: 20px;
+    transition: all 0.3s;
+}
+
+.sidebar.collapsed~.main-content {
+    margin-left: 70px;
+}
